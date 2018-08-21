@@ -1,0 +1,12 @@
+An accountant is a person who looks after bookkeeping and auditing and analysing accounts and is well trained to do so. They prepare annual reports and statements for budgets and decision-making. They give advice on investment opportunities as well. They can either be employed by big firms and management companies where accountants are very much necessary or they can set up their own private practice. 
+
+Small budget businesses or companies who are not able to afford accountants with huge salaries go to these private practising accountants for auditing and analysing their annual reports. They play a very important role in the financial industry and investment companies as well as private corporations where they handle every finance-related issue.
+
+**Reasons Why You Should Hire An Accountant**	
+
+* When you start a company or a consultancy, you have to do a lot of paperwork. Your priority at that time becomes generating your business and fulfilling your orders and looking after your customers. Paper works can be time-consuming and can distract you from your main work. [Accountants in Kent](https://www.bluerocketaccounting.com/), au fait with all the tax laws, deadlines analysing and auditing your annual budgets and reports can come handy and allows you to use your time more efficiently.
+* Avoiding let penalty fines when you are doing business or maintaining paperwork is very important. Accountants keep you up-to-date on all your paperwork and tax filing so that you never miss a deadline. 
+* A good accountant understands your needs for flourishing your business and will know how to save your money. They provide you with the best advice on how to run your business in a tax efficient way. They help you in running the company in the most efficient way of understanding what you can and cannot claim through your business.
+* They will give you advice and wisdom by helping you in growing your business and also help you in filling your forms correctly and understanding the new legislation. Otherwise, you may observe a dent in your profit margins and not avail any legal benefits. An accountant bookkeeper Kent maintains all your important files and documents that may be needed in future use or other endeavours.
+
+Now you know all the benefits you can enjoy by appointing an accountant. They not only handle your financial requirements but also help you in running your business smoothly and hassle-free. Therefore, appoint accountant now to take your business to a new height.
